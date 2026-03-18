@@ -17,6 +17,22 @@ export const metadata: Metadata = {
   title: "Game Gallery — Discover & Play",
   description:
     "Browse a curated collection of games. Pick one and start playing instantly.",
+  twitter: {
+    card: "player",
+    site: "@playstackmon",
+    title: "Game Gallery — Discover & Play",
+    description:
+      "Browse a curated collection of games. Pick one and start playing instantly.",
+    images: ["https://twittermebedd.vercel.app/TemplateData/Coverr.png"],
+    players: [
+      {
+        playerUrl: "https://twittermebedd.vercel.app/",
+        streamUrl: "https://twittermebedd.vercel.app/",
+        width: 1280,
+        height: 1280,
+      },
+    ],
+  },
 };
 
 export default function RootLayout({
