@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Game Gallery — Discover & Play",
     description:
       "Browse a curated collection of games. Pick one and start playing instantly.",
-    images: ["https://twittermebedd.vercel.app/TemplateData/Coverr.png"],
+    images: ["https://twittermebedd.vercel.app/twitterimage/stackmon.jpg"],
     players: [
       {
         playerUrl: "https://twittermebedd.vercel.app/",
