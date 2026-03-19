@@ -36,7 +36,8 @@ body {
   background: var(--bg-base);
   color: var(--text-primary);
   font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
-  min-height: 100dvh;
+  height: 100%;
+  overflow: hidden;
 }
 
 ::selection {

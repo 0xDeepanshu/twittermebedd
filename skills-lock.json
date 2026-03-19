@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "solana-dev": {
+      "source": "solana-foundation/solana-dev-skill",
+      "sourceType": "github",
+      "computedHash": "17e2d0f035907f8703b987bab0a10aab7e3a59e5e7eafbbade9de6d669f7670b"
+    },
     "ui-ux-pro-max": {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",

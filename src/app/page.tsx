@@ -1,11 +1,11 @@
 "use client";
 
 import { useCallback, useState } from "react";
-import { games, categories } from "../data/games";
-import { Navbar } from "../components/Navbar";
-import { Hero } from "../components/Hero";
 import { CategoryPills } from "../components/CategoryPills";
 import { GameCard } from "../components/GameCard";
+import { Hero } from "../components/Hero";
+import { Navbar } from "../components/Navbar";
+import { categories, games } from "../data/games";
 
 export default function Home() {
   const [activeCategory, setActiveCategory] = useState("All");

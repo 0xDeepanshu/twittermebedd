@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Geist_Mono } from "next/font/google";
+import { Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -35,6 +35,8 @@ export const metadata: Metadata = {
   },
 };
 
+import { Providers } from "./providers";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -43,9 +45,16 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${geistMono.variable} antialiased`}
+      className={`${inter.variable} ${geistMono.variable} antialiased h-full overflow-hidden`}
     >
-      <body className="min-h-dvh flex flex-col bg-noise">{children}</body>
+      <body className="h-full overflow-hidden bg-noise">
+        <div
+          className="h-full w-full overflow-y-auto overflow-x-hidden relative"
+          style={{ WebkitOverflowScrolling: "touch" }}
+        >
+          <Providers>{children}</Providers>
+        </div>
+      </body>
     </html>
   );
 }

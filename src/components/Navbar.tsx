@@ -1,4 +1,5 @@
 import { GamepadIcon, SearchIcon } from "./Icons";
+import { WalletButton } from "./WalletButton";
 
 export const Navbar = () => {
   return (
@@ -15,24 +16,14 @@ export const Navbar = () => {
         <div className="flex items-center gap-2.5">
           <GamepadIcon />
           <span className="text-[15px] font-semibold tracking-tight">
-            Rupture Labs Game Gallery
+            Rupture Labs Games
           </span>
         </div>
 
-        <button
-          type="button"
-          className="glass-button flex items-center gap-2 px-3.5 py-2 text-[13px]"
-          style={{ borderRadius: "var(--radius-pill)" }}
-          aria-label="Search games"
-        >
-          <SearchIcon />
-          <span
-            className="hidden sm:inline"
-            style={{ color: "var(--text-muted)" }}
-          >
-            Search...
-          </span>
-        </button>
+        <div className="flex items-center gap-3">
+          <WalletButton />
+
+        </div>
       </div>
     </nav>
   );
